@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/orteg/OneDrive/Escritorio/Workspace/Instrumental Dufour/instrumental-dufour-front-vite/**)",
+      "Bash(npm run:*)",
+      "Bash(grep -o '\\\\$[a-zA-Z_-]*')",
+      "Bash(grep -r \"react-toastify\\\\|react-bootstrap\\\\|sweetalert2\\\\|react-hook-form\\\\|@hookform\\\\|from ''yup''\\\\|react-datepicker\" \"C:\\\\Users\\\\orteg\\\\OneDrive\\\\Escritorio\\\\Workspace\\\\Instrumental Dufour\\\\instrumental-dufour-front-vite\\\\src\" --include=\"*.jsx\" --include=\"*.tsx\" --include=\"*.js\" --include=\"*.ts\" -l)"
+    ]
+  }
+}

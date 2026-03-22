@@ -1,0 +1,28 @@
+#new{
+    overflow: hidden;
+    padding-bottom: 100px;
+    img{
+        width: 600px;
+        border-radius: 4px;
+        filter: brightness(.25);
+    }
+    article{
+        margin: 0;
+        padding: 0;
+    }
+}
+.new-p{
+    @extend .about-us-p;
+    text-align: justify;
+}
+.new-subtitle{
+    @extend .main-subtitle;
+    text-align: left;
+    color: $Ccoffe
+}
+
+.newInfo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}

@@ -1,0 +1,131 @@
+// ─── Colors ─────────────────────────────────────────────────
+$main-blue:  #053c9b;
+$nav-blue:   #004aca;
+$blue-text:  #00266e;
+$dark-blue:  rgb(7, 4, 39);
+$Clight:     #e8e8e8;
+$Cgold:      rgb(250, 183, 0);
+$Ccoffe:     #d7a360;
+$Contact:    $Clight;
+$Cdark:      #212121;
+$board:      #852004;
+$cardP:      1.6rem;
+$cardSubP:   2rem;
+
+// ─── Utility classes ─────────────────────────────────────────
+.preventSelect {
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+// ─── Flexbox shorthand ──────────────────────────────────────
+@mixin flex($flex, $direction, $just, $align) {
+    display: $flex;
+    flex-direction: $direction;
+    justify-content: $just;
+    align-items: $align;
+}
+
+// ─── Font-size mixins ────────────────────────────────────────
+@mixin h1 {
+    @media (min-width:1400px)  { font-size: 40px; }
+    @media (max-width:1400px)  { font-size: 35px; }
+    @media (max-width:1200px)  { font-size: 30px; }
+    @media (max-width:991px)   { font-size: 40px; }
+    @media (max-width:576px)   { font-size: 35px; }
+    @media (max-width:400px)   { font-size: 30px; }
+    @media (max-width:350px)   { font-size: 25px; }
+}
+@mixin li {
+    @media (max-width:991px) { margin: 0rem 1rem; padding: 1.5rem; a,p { font-size: 2rem; } }
+    @media (max-width:768px) { margin: 1rem; padding: 0 1.5rem; a,p { font-size: 2rem; } }
+    @media (max-width:576px) { margin: 0 .5rem; padding: 0 1.5rem; a,p { font-size: 1.8rem; } }
+    @media (max-width:500px) { margin: 0 .5rem; padding: 0 .5rem; }
+    @media (max-width:400px) { margin: 0 .5rem; padding: 0 .5rem; a,p { font-size: 1.6rem; } }
+}
+@mixin main-title {
+    @media (min-width:1200px) { font-size: 10rem; }
+    @media (max-width:1200px) { font-size: 10rem; }
+    @media (max-width:991px)  { font-size: 10rem; }
+    @media (max-width:768px)  { font-size: 10rem; }
+    @media (max-width:576px)  { font-size: 8rem; padding: 50px 0; }
+    @media (max-width:368px)  { font-size: 8rem; padding: 50px 0; }
+}
+@mixin main-subtitle {
+    @media (min-width:1200px) { font-size: 3rem; }
+    @media (max-width:1200px) { font-size: 3rem; }
+    @media (max-width:991px)  { font-size: 3rem; }
+    @media (max-width:768px)  { font-size: 2.5rem; }
+    @media (max-width:576px)  { font-size: 2.5rem; }
+    @media (max-width:368px)  { font-size: 2rem; }
+}
+@mixin video-title {
+    @media (min-width:1200px) { font-size: 12rem; }
+    @media (max-width:1200px) { font-size: 8rem; }
+    @media (max-width:991px)  { font-size: 8rem; }
+    @media (max-width:768px)  { font-size: 6rem; }
+    @media (max-width:576px)  { font-size: 4rem; }
+    @media (max-width:368px)  { font-size: 3.5rem; }
+}
+@mixin video-subtitle {
+    @media (min-width:1200px) { font-size: 2rem; }
+    @media (max-width:1200px) { font-size: 1.8rem; }
+    @media (max-width:991px)  { font-size: 1.8rem; }
+    @media (max-width:768px)  { font-size: 1.6rem; }
+    @media (max-width:576px)  { font-size: 1.6rem; }
+    @media (max-width:368px)  { font-size: 2rem; }
+}
+@mixin about-p {
+    @media (min-width:1200px) { font-size: 2.5rem; line-height: 5rem; }
+    @media (max-width:1200px) { font-size: 2.5rem; line-height: 5rem; }
+    @media (max-width:991px)  { font-size: 2.5rem; line-height: 5rem; }
+    @media (max-width:768px)  { font-size: 2.5rem; line-height: 5rem; }
+    @media (max-width:576px)  { font-size: 2rem;   line-height: 3.5rem; }
+    @media (max-width:368px)  { font-size: 1.8rem; line-height: 3rem; }
+}
+@mixin cont-n {
+    @media (min-width:1200px) { font-size: 4.5rem; }
+    @media (max-width:1200px) { font-size: 4.5rem; }
+    @media (max-width:991px)  { font-size: 4.5rem; }
+    @media (max-width:768px)  { font-size: 4.5rem; }
+    @media (max-width:576px)  { font-size: 3.5rem; }
+    @media (max-width:368px)  { font-size: 3rem; }
+}
+@mixin cont-p {
+    @media (min-width:1200px) { font-size: 3.5rem; }
+    @media (max-width:1200px) { font-size: 3.5rem; }
+    @media (max-width:991px)  { font-size: 3.5rem; }
+    @media (max-width:768px)  { font-size: 3.5rem; }
+    @media (max-width:576px)  { font-size: 3rem; }
+    @media (max-width:368px)  { font-size: 2rem; }
+}
+@mixin card-title   { @media (max-width: 576px) { font-size: 2.5rem; } }
+@mixin card-p       { @media (max-width: 576px) { font-size: 1.2rem; } @media (max-width: 500px) { font-size: 1.2rem; } }
+@mixin card-sub-p   { @media (max-width: 576px) { font-size: 1.2rem; } }
+@mixin card-boton   { @media (max-width: 576px) { font-size: 1.3rem; } }
+@mixin card-featured { @media (max-width: 576px) { font-size: 1.4rem; } }
+@mixin card-flipped-p { @media (max-width: 576px) { font-size: 1.4rem; padding: 0; margin: 10px 0; } }
+@mixin footer-title {
+    @media (min-width:140px)  { font-size: 4rem; }
+    @media (max-width:1400px) { font-size: 3.5rem; }
+    @media (max-width:991px)  { font-size: 3.5rem; }
+    @media (max-width:576px)  { font-size: 3.5rem; }
+    @media (max-width:368px)  { font-size: 3.5rem; }
+}
+@mixin footer-slogan {
+    @media (min-width:140px)  { font-size: 2rem; }
+    @media (max-width:1400px) { font-size: 1.8rem; }
+    @media (max-width:1200px) { font-size: 1.8rem; padding: 0 20px; }
+    @media (max-width:991px)  { font-size: 1.8rem; }
+    @media (max-width:768px)  { font-size: 1.6rem; }
+    @media (max-width:576px)  { font-size: 1.8rem; }
+    @media (max-width:368px)  { font-size: 1.8rem; }
+}
+@mixin footer-info {
+    @media (min-width:140px)  { font-size: 1.6rem; }
+    @media (max-width:1400px) { font-size: 1.5rem; }
+    @media (max-width:991px)  { font-size: 1.5rem; }
+    @media (max-width:576px)  { font-size: 1.5rem; }
+    @media (max-width:368px)  { font-size: 1.5rem; }
+}

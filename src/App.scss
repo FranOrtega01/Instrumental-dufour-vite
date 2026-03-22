@@ -1,0 +1,10 @@
+@use 'bootstrap/scss/bootstrap-grid';
+@use 'bootstrap/scss/bootstrap-utilities';
+@use './styles/index';
+
+// Carousel controls (Home page)
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+    z-index: 2000;
+    filter: invert(100%);
+}

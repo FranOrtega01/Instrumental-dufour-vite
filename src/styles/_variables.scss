@@ -1,0 +1,31 @@
+// ─── Brand Colors ────────────────────────────────────────────
+$brand-primary:  #053c9b;   // main blue
+$brand-nav:      #004aca;   // nav blue
+$brand-text:     #00266e;   // body blue text
+$brand-dark:     rgb(7, 4, 39);
+
+// ─── Admin ───────────────────────────────────────────────────
+$admin-sidebar-start: #6A5BE2;
+$admin-sidebar-end:   #1b1c30;
+$admin-accent:        #3B38C6;
+
+// ─── UI Palette ──────────────────────────────────────────────
+$light:   #e8e8e8;
+$gold:    rgb(250, 183, 0);
+$coffee:  #d7a360;
+$board:   #852004;
+
+// ─── Aliases kept for backward-compat with Home SCSS ─────────
+$nav-blue:   $brand-nav;
+$main-blue:  $brand-primary;
+$blue-text:  $brand-text;
+$dark-blue:  $brand-dark;
+$Clight:     $light;
+$Cgold:      $gold;
+$Ccoffe:     $coffee;
+$Contact:    $Clight;
+$Cdark:      #212121;
+
+// ─── Typography tokens ───────────────────────────────────────
+$cardP:    1.6rem;
+$cardSubP: 2rem;
